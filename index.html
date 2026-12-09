@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>FameBillie</title>
+  <meta name="description" content="FameBillie — Independent game studio.">
+  <style>
+    :root {
+      color-scheme: dark light;
+      --bg: #0f1318;
+      --card: #171d25;
+      --text: #e8edf2;
+      --muted: #9aa7b5;
+      --border: #26313f;
+      --accent: #4ea1ff;
+    }
+    @media (prefers-color-scheme: light) {
+      :root {
+        --bg: #f6f8fa;
+        --card: #ffffff;
+        --text: #1b2430;
+        --muted: #576475;
+        --border: #dce3eb;
+        --accent: #0b66c3;
+      }
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Oxygen, Ubuntu, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.6;
+    }
+    main {
+      max-width: 760px;
+      margin: 0 auto;
+      padding: 48px 20px 64px;
+    }
+    h1 {
+      margin: 0 0 8px;
+      font-size: 2rem;
+      letter-spacing: -0.02em;
+    }
+    .subtitle {
+      margin: 0 0 32px;
+      color: var(--muted);
+    }
+    .card {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 24px;
+      margin-bottom: 20px;
+    }
+    .card h2 {
+      margin: 0 0 8px;
+      font-size: 1.25rem;
+    }
+    .card p {
+      margin: 0 0 12px;
+      color: var(--muted);
+    }
+    a {
+      color: var(--accent);
+      text-decoration: none;
+    }
+    a:hover {
+      text-decoration: underline;
+    }
+    .links {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 16px;
+      margin-top: 12px;
+      font-weight: 500;
+    }
+    footer {
+      margin-top: 40px;
+      padding-top: 20px;
+      border-top: 1px solid var(--border);
+      color: var(--muted);
+      font-size: 0.9rem;
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <h1>FameBillie</h1>
+    <p class="subtitle">Independent game development</p>
+
+    <section class="card">
+      <h2>Drone Operations: FPV War Sim</h2>
+      <p>Tactical FPV drone warfare simulator for Android.</p>
+      <div class="links">
+        <a href="/droneoperationsmobile/privacy">Privacy Policy</a>
+        <a href="mailto:support@famebillie.com">Support</a>
+      </div>
+    </section>
+
+    <section class="card">
+      <h2>Contact</h2>
+      <p>For game support, bug reports, or privacy inquiries, email <a href="mailto:support@famebillie.com">support@famebillie.com</a>.</p>
+    </section>
+
+    <footer>
+      &copy; 2026 FameBillie. All rights reserved.
+    </footer>
+  </main>
+</body>
+</html>
