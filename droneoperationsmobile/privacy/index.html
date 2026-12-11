@@ -103,7 +103,7 @@
       <p class="meta">
         <strong>Developer:</strong> FameBillie &nbsp;|&nbsp;
         <strong>Package ID:</strong> <code>com.famebillie.droneoperations</code> &nbsp;|&nbsp;
-        <strong>Last updated:</strong> 9 December 2026
+        <strong>Last updated:</strong> 11 December 2026
       </p>
 
       <p>
@@ -115,9 +115,9 @@
       <h2>1. Summary of Data Handling</h2>
       <ul>
         <li><strong>No developer user accounts:</strong> You do not need to register or create an account with FameBillie to play the App.</li>
-        <li><strong>Local gameplay storage:</strong> Game progress, unlocks, and settings are stored locally on your device. We do not operate our own player-profile or cloud-save servers.</li>
+        <li><strong>Local gameplay storage:</strong> Game progress, unlocks, cached purchase entitlements, and settings are stored locally on your device (with progression saves stored in encrypted form). We do not operate our own player-profile or cloud-save servers, though Android's built-in Auto Backup may back up your local save data to your Google account according to your device settings.</li>
         <li><strong>Third-party advertising SDKs:</strong> The App integrates third-party advertising services (Unity LevelPlay / ironSource and Unity Ads), which may automatically collect certain device, advertising, and diagnostic information to deliver, measure, and improve ads.</li>
-        <li><strong>In-app purchases:</strong> Optional in-app purchases are processed by Google Play. We do not collect or store your payment card or billing credentials.</li>
+        <li><strong>In-app purchases:</strong> Optional one-time (non-consumable) in-app purchases are processed by Google Play and integrated using Unity In-App Purchasing (Unity Gaming Services). We do not collect or store your payment card or billing credentials.</li>
       </ul>
 
       <h2>2. Information Collected and Used</h2>
@@ -145,16 +145,25 @@
         We do not control how these third-party partners independently process data. Please review their privacy policies for full details:
       </p>
       <ul>
-        <li>Unity Technologies (Unity Engine, Unity Ads &amp; Unity LevelPlay): <a href="https://unity.com/legal/privacy-policy" target="_blank" rel="noopener noreferrer">https://unity.com/legal/privacy-policy</a></li>
+        <li>Unity Technologies (Unity Engine, Unity Gaming Services, Unity IAP, Unity Ads &amp; Unity LevelPlay): <a href="https://unity.com/legal/privacy-policy" target="_blank" rel="noopener noreferrer">https://unity.com/legal/privacy-policy</a></li>
         <li>ironSource / Unity LevelPlay Privacy Policy: <a href="https://www.is.com/privacy-policy/" target="_blank" rel="noopener noreferrer">https://www.is.com/privacy-policy/</a></li>
       </ul>
 
-      <p><strong>c) In-App Purchases (Google Play Billing)</strong></p>
+      <p><strong>c) In-App Purchases (Google Play Billing &amp; Unity IAP)</strong></p>
       <p>
-        If the App offers optional in-app purchases, transactions are processed securely through <strong>Google Play</strong>.
-        FameBillie never receives or stores your credit card details, bank details, or billing address. We only receive purchase
-        tokens, product identifiers, and entitlement status from Google Play as needed to unlock purchased items and prevent fraud.
-        See Google's Privacy Policy: <a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">https://policies.google.com/privacy</a>.
+        The App offers optional one-time (non-consumable) in-app purchases (such as <em>Remove Forced Ads</em> and
+        <em>Commander Pack</em>). All payment transactions are processed securely through <strong>Google Play</strong>,
+        and store integration is provided using <strong>Unity In-App Purchasing</strong> and <strong>Unity Gaming Services Core</strong>.
+        FameBillie never receives or stores your credit card details, bank account details, or billing address.
+      </p>
+      <p>
+        To unlock purchased items, support <em>Restore Purchases</em>, and prevent fraud, the App and its billing SDKs process
+        <strong>purchase history and transaction metadata</strong> (such as product identifiers, purchase tokens, and entitlement
+        status) along with basic device/app identifiers and SDK diagnostic metrics needed to initialize and operate in-app purchasing.
+        Entitlement status is cached locally in your encrypted save file so purchased perks continue working offline, and is
+        re-verified with Google Play when online. See Google's Privacy Policy:
+        <a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">https://policies.google.com/privacy</a>
+        (and Unity Technologies' Privacy Policy linked above).
       </p>
 
       <p><strong>d) Platform Diagnostics</strong></p>
@@ -171,17 +180,19 @@
       </p>
       <ul>
         <li><strong>Advertising and mediation partners</strong> (Unity LevelPlay / ironSource, Unity Ads, and demand partners participating through mediation) for ad serving, measurement, and fraud prevention.</li>
-        <li><strong>Platform and billing providers</strong> (Google Play) for app distribution, in-app purchase verification, and aggregated stability diagnostics.</li>
+        <li><strong>Platform, billing, and SDK service providers</strong> (Google Play and Unity Technologies — Unity In-App Purchasing / Unity Gaming Services Core) for app distribution, in-app purchase verification, entitlement restoration, and aggregated stability or SDK diagnostics.</li>
         <li><strong>Legal compliance:</strong> When required to comply with applicable law, legal process, or to protect our legal rights.</li>
       </ul>
 
       <h2>4. Data Security and Retention</h2>
       <p>
         Data transmitted by third-party SDKs and platform services is encrypted in transit using industry-standard HTTPS/TLS.
-        Gameplay saves and settings remain locally on your device until you clear the App's storage or uninstall the App.
+        Gameplay saves and cached purchase entitlements are stored in encrypted form locally on your device until you clear the
+        App's storage or uninstall the App. If Android Auto Backup is enabled on your device, Android may also automatically back up
+        the App's encrypted local save data to your personal Google Drive account under Google's standard backup controls.
         Support emails sent to <a href="mailto:support@famebillie.com">support@famebillie.com</a> are retained only as long as
-        needed to handle your inquiry and maintain support records. Data collected by third-party advertising partners is retained
-        in accordance with their respective privacy policies.
+        needed to handle your inquiry and maintain support records. Data collected by third-party advertising and billing partners
+        is retained in accordance with their respective privacy policies.
       </p>
 
       <h2>5. Your Privacy Rights and Choices</h2>
@@ -203,14 +214,15 @@
           privacy choices).
         </li>
         <li>
-          <strong>Deleting Local Data:</strong> Because game saves are stored locally on your device, uninstalling the App or clearing
-          App storage in Android settings permanently deletes your local game data.
+          <strong>Deleting Local &amp; Backed-Up Data:</strong> Because game saves are stored locally on your device, uninstalling the
+          App or clearing App storage in Android settings deletes your local game data. If Android Auto Backup is enabled on your
+          device, you can also manage or delete backed-up app data via your Android backup / Google Drive settings.
         </li>
       </ul>
       <p>
         To exercise any privacy rights regarding data held by FameBillie, contact us at
-        <a href="mailto:support@famebillie.com">support@famebillie.com</a>. For data held directly by Unity Ads / LevelPlay or Google,
-        you may also exercise your rights directly through their privacy portals linked above.
+        <a href="mailto:support@famebillie.com">support@famebillie.com</a>. For data held directly by Unity Technologies (Unity Ads /
+        LevelPlay / Gaming Services) or Google, you may also exercise your rights directly through their privacy portals linked above.
       </p>
 
       <h2>6. Children's Privacy</h2>
