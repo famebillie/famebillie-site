@@ -152,10 +152,11 @@
           <strong>Unity Ads</strong> and <strong>Google AdMob</strong> to show interstitial and rewarded video ads, along with
           <strong>Google User Messaging Platform</strong> to manage regional advertising privacy and consent choices. When these
           services are used, ad partners may automatically
-          collect and share device and advertising identifiers (such as your Android Advertising ID and App Set ID), approximate
+          collect and share device, advertising and user identifiers (such as your Android Advertising ID and App Set ID), approximate
           location inferred from your IP address (never precise GPS), technical device details (model, OS version, language,
-          screen size, network type, and IP address), and ad interaction and diagnostic data (impressions, clicks, rewarded
-          completions, and ad performance or error logs).
+          screen size, network type, and IP address), app usage and ad interaction data (such as impressions, clicks, and rewarded
+          completions), and crash logs and performance diagnostics. Unity Ads may also process in-app purchase history for
+          advertising and analytics purposes, subject to applicable privacy requirements and user consent choices.
         </li>
         <li>
           <strong>In-app purchases and store SDK telemetry:</strong> Optional one-time in-app purchases are processed by
@@ -163,8 +164,8 @@
           <strong>Unity In-App Purchasing</strong> and <strong>Unity Gaming Services Core</strong>, the App processes necessary
           transaction and entitlement data (such as product identifiers, purchase tokens or receipts, and ownership status) to
           unlock purchases and support <em>Restore Purchases</em>. Separately, during initialisation and purchase flows, Unity's
-          purchasing SDK sends additional telemetry — including installation identifiers, basic device and app information, and
-          purchase-event data — to Unity for SDK configuration, operation, and purchase insights. Standalone Unity Analytics and
+          purchasing SDK sends additional telemetry — including installation identifiers, basic device and app information,
+          performance and diagnostic information, and purchase-event data — to Unity for SDK configuration, operation, and purchase insights. Standalone Unity Analytics and
           Unity Cloud Diagnostics are not enabled.
         </li>
         <li>
@@ -264,7 +265,7 @@
         <a href="mailto:support@famebillie.com">support@famebillie.com</a> to ask about safeguards for transfers we control.
       </p>
 
-      <h2>6. Data retention, security and deletion</h2>
+      <h2 id="data-deletion">6. Data retention, security and deletion</h2>
       <p>
         <strong>Retention:</strong> Local gameplay saves, cached purchase entitlements, and settings stay on your device until
         you clear App storage or uninstall the App. Android Auto Backup copies remain in your Google Drive under your Android
