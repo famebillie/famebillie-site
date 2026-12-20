@@ -114,7 +114,7 @@
       <p class="meta">
         <strong>Developer:</strong> BILLIE GAMES LTD (FameBillie) &nbsp;|&nbsp;
         <strong>Package ID:</strong> <code>com.famebillie.droneoperations</code> &nbsp;|&nbsp;
-        <strong>Last updated:</strong> 15 December 2026
+        <strong>Last updated:</strong> 20 December 2026
       </p>
 
       <p>
@@ -142,10 +142,18 @@
           message contents so we can respond and keep appropriate support or privacy records.
         </li>
         <li>
-          <strong>Local game data and reminders:</strong> Game progress, unlocks, cached purchase entitlements, and settings are
+          <strong>Local game data and reminders:</strong> Game progress, unlocks, score records, cached purchase entitlements, and settings are
           stored locally on your device. Optional daily reminders are scheduled on your device only; no push notification tokens
           or reminder data leave your device, and you can switch them off in the App's settings or Android settings. If Android
           Auto Backup is enabled on your device, Android may back up local app data to your Google account under Google's controls.
+        </li>
+        <li>
+          <strong>Google Play Games Services and optional leaderboards:</strong> The App integrates
+          <strong>Google Play Games Services</strong> for optional online leaderboards. The service initialises when you open the
+          App and may automatically sign in an existing Google Play Games profile, though online score sharing is off by default
+          and strictly opt-in. If you choose to participate, the App uses your Play Games profile (gamer tag and player identifier)
+          to submit new scores to Google Play Games and show leaderboard rankings. Public visibility of your gamer tag and scores
+          is controlled by your Google Play Games profile settings.
         </li>
         <li>
           <strong>Advertising and consent SDKs:</strong> The App integrates <strong>Unity LevelPlay (ironSource)</strong> mediation,
@@ -188,7 +196,8 @@
         <li>
           <strong>Consent (and applicable device-storage privacy rules):</strong> Delivering personalised ads, and accessing or
           storing information on your device for advertising purposes (including ad measurement, frequency capping, and fraud
-          prevention) where consent is required by law.
+          prevention) where consent is required by law; and sharing your scores on optional Google Play Games leaderboards when
+          you choose to opt in.
         </li>
         <li>
           <strong>Performance of a contract:</strong> Processing necessary purchase and entitlement records to deliver optional
@@ -208,7 +217,8 @@
         Contacting support is optional, though we need your email address to reply. In-app purchases are optional, but transaction
         data must be processed to complete or restore them. Where advertising consent is required, giving consent is optional and
         declining it does not stop you playing the core game (although optional rewarded-ad bonuses may be unavailable if ads
-        cannot load).
+        cannot load). Online leaderboards are also optional; leaving score sharing off does not affect core gameplay or local
+        records.
       </p>
 
       <h2>4. Advertising and privacy choices</h2>
@@ -243,13 +253,14 @@
       </p>
       <ul>
         <li><strong>Advertising and consent partners:</strong> Unity LevelPlay (ironSource), Unity Ads, Google AdMob, their associated advertising demand partners, and Google User Messaging Platform.</li>
-        <li><strong>Platform and SDK providers:</strong> Google Play (app distribution, billing, Android Auto Backup, and Android Vitals) and Unity Technologies (Unity In-App Purchasing and Unity Gaming Services Core).</li>
+        <li><strong>Platform and SDK providers:</strong> Google Play (app distribution, billing, optional Play Games leaderboards, Android Auto Backup, and Android Vitals) and Unity Technologies (Unity In-App Purchasing and Unity Gaming Services Core).</li>
         <li><strong>Hosting and communications providers:</strong> GitHub (hosting this website) and our email provider for support correspondence.</li>
         <li><strong>Legal and regulatory recipients:</strong> Professional advisers, courts, or authorities where required by law or to protect legal rights.</li>
       </ul>
       <p>
         Partners such as Google, Unity Technologies, and ironSource act as independent controllers for parts of their services
-        (such as billing, platform diagnostics, and ad-network operations) under their own privacy policies:
+        (such as billing, Play Games profiles and leaderboards, platform diagnostics, and ad-network operations) under their own
+        privacy policies:
       </p>
       <ul>
         <li>Unity Technologies: <a href="https://unity.com/legal/game-player-and-app-user-privacy-policy" target="_blank" rel="noopener noreferrer">https://unity.com/legal/game-player-and-app-user-privacy-policy</a></li>
@@ -267,7 +278,7 @@
 
       <h2 id="data-deletion">6. Data retention, security and deletion</h2>
       <p>
-        <strong>Retention:</strong> Local gameplay saves, cached purchase entitlements, and settings stay on your device until
+        <strong>Retention:</strong> Local gameplay saves, score records, cached purchase entitlements, and settings stay on your device until
         you clear App storage or uninstall the App. Android Auto Backup copies remain in your Google Drive under your Android
         and Google backup settings. Support and privacy emails are kept only as long as reasonably needed to resolve your
         enquiry, keep required statutory rights or complaint records, and handle potential legal claims, after which they are
@@ -281,8 +292,14 @@
       </p>
       <p>
         <strong>Deleting your data:</strong> Clearing App storage in Android settings or uninstalling the App removes local
-        on-device data, but does not automatically delete Google Drive cloud backups, Google Play purchase history, or data
-        previously collected by third-party providers. You can remove backed-up data in your Android or Google Drive settings.
+        on-device data, but does not automatically delete Google Drive cloud backups, Google Play purchase history, Play Games
+        leaderboard scores, or data previously collected by third-party providers. You can turn off online score sharing or clear
+        local score records in <em>Settings &rarr; General &rarr; Mission Records</em> (this stops future uploads or removes device
+        records, but does not delete scores already submitted to Google). To manage your Play Games profile visibility or delete
+        Play Games data held by Google, use Google's
+        <a href="https://play.google.com/games/profile" target="_blank" rel="noopener noreferrer">Play Games profile</a> or
+        <a href="https://support.google.com/googleplay/answer/9130646?hl=en-001" target="_blank" rel="noopener noreferrer">Play Games data management</a>
+        settings. You can remove backed-up data in your Android or Google Drive settings.
         To request deletion of personal data held by us or processed on our behalf, email
         <a href="mailto:support@famebillie.com">support@famebillie.com</a>. For data controlled independently by Unity,
         ironSource, or Google, you can also use the privacy portals in their policies above.
@@ -311,7 +328,7 @@
       <p>
         <strong>Young players and parents:</strong> The App is available to teenagers as well as adults, subject to app store
         ratings and device controls. We do not offer player accounts or ask for personal contact details inside the App, though
-        integrated advertising and store services may collect device and usage data as described above. Parents or guardians who
+        integrated advertising, leaderboard, and store services may collect device and usage data as described above. Parents or guardians who
         have questions or wish to request deletion of personal data held by us or processed on our behalf can contact
         <a href="mailto:support@famebillie.com">support@famebillie.com</a>.
       </p>
