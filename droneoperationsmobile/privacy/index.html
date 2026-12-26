@@ -174,12 +174,21 @@
           transaction and entitlement data (such as product identifiers, purchase tokens or receipts, and ownership status) to
           unlock purchases and support <em>Restore Purchases</em>. Separately, during initialisation and purchase flows, Unity's
           purchasing SDK sends additional telemetry — including installation identifiers, basic device and app information,
-          performance and diagnostic information, and purchase-event data — to Unity for SDK configuration, operation, and purchase insights. Standalone Unity Analytics and
-          Unity Cloud Diagnostics are not enabled.
+          performance and diagnostic information, and purchase-event data — to Unity for SDK configuration, operation, and purchase insights.
         </li>
         <li>
-          <strong>Platform diagnostics:</strong> We do not include separate third-party crash-reporting or behavioural analytics SDKs.
-          Google Play and Android may collect crash reports, freeze (ANR) reports, and performance metrics ("Android Vitals")
+          <strong>Gameplay analytics:</strong> Where permitted by your privacy choices (managed via <strong>InMobi CMP</strong>),
+          the App uses <strong>Unity Analytics</strong> to collect gameplay, progression, ad-completion, and purchase-event
+          telemetry (such as mission outcomes, drone losses, control mode changes, progression unlocks, and completed purchase
+          product identifiers), together with an installation identifier, basic device and app details, and approximate region
+          inferred from your IP address. Analytics collection remains disabled until your privacy choices are resolved and stops
+          if you decline or withdraw consent.
+        </li>
+        <li>
+          <strong>Diagnostics and crash reporting:</strong> The App uses <strong>Unity Diagnostics</strong> to collect crash logs,
+          freeze (ANR) reports, unhandled error reports, device and OS details, and non-personal gameplay context (such as active
+          screen, mission, drone type, control mode, entitlement tier, and language) to diagnose bugs and maintain stability.
+          Google Play and Android may also collect crash reports, freeze (ANR) reports, and performance metrics ("Android Vitals")
           based on your device and Google account settings, and share aggregated stability reports with us.
         </li>
         <li>
@@ -195,10 +204,10 @@
       </p>
       <ul>
         <li>
-          <strong>Consent (and applicable device-storage privacy rules):</strong> Delivering personalised ads, and accessing or
-          storing information on your device for advertising purposes (including ad measurement, frequency capping, and fraud
-          prevention) where consent is required by law; and sharing your scores on optional Google Play Games leaderboards when
-          you choose to opt in.
+          <strong>Consent (and applicable device-storage privacy rules):</strong> Delivering personalised ads, accessing or
+          storing information on your device for advertising or gameplay analytics purposes (including ad measurement, frequency
+          capping, fraud prevention, and Unity Analytics telemetry) where consent is required by law; and sharing your scores on
+          optional Google Play Games leaderboards when you choose to opt in.
         </li>
         <li>
           <strong>Performance of a contract:</strong> Processing necessary purchase and entitlement records to deliver optional
@@ -207,7 +216,7 @@
         <li>
           <strong>Legitimate interests:</strong> Used only where balanced against your rights and where consent is not required —
           specifically to answer support enquiries and bug reports, keep the App secure and reliable, prevent fraud or tampering,
-          fix crashes using aggregated Android Vitals reports, and handle privacy enquiries or legal claims.
+          diagnose and fix crashes using Unity Diagnostics and aggregated Android Vitals reports, and handle privacy enquiries or legal claims.
         </li>
         <li>
           <strong>Legal obligations:</strong> Managing required regional privacy choices and keeping required accounting, tax, or statutory data protection and complaint records.
@@ -225,11 +234,13 @@
       <h2>4. Advertising and privacy choices</h2>
       <p>
         Where required by law (including in the UK, EEA, and Switzerland), the App uses
-        <strong>InMobi CMP</strong> to request your consent before loading personalised advertisements or using consent-dependent
-        advertising storage and access technologies, and requests only restricted ads if consent is refused or the consent service
-        cannot be reached. You can refuse or withdraw consent at any time without affecting prior lawful processing. In regions
-        where privacy options are required, you can review or update your advertising choices inside the App via
-        <em>Settings &rarr; Info &amp; Legal &rarr; Privacy Options</em>, which clears previously loaded ads when your choices change.
+        <strong>InMobi CMP</strong> to request your consent before loading personalised advertisements, enabling Unity Analytics,
+        or using consent-dependent storage and access technologies, and requests only restricted ads (with Unity Analytics disabled)
+        if consent is refused or the consent service cannot be reached. You can refuse or withdraw consent at any time without
+        affecting prior lawful processing. In regions where privacy options are required, you can review or update your advertising
+        and analytics choices inside the App via
+        <em>Settings &rarr; Info &amp; Legal &rarr; Privacy Options</em>, which clears previously loaded ads and updates analytics
+        collection when your choices change.
       </p>
       <p>
         Refusing personalised ads does not necessarily stop all ads from appearing, and any remaining non-personalised or
@@ -255,7 +266,7 @@
       </p>
       <ul>
         <li><strong>Advertising and consent partners:</strong> Unity LevelPlay (ironSource), Unity Ads (and associated advertising demand partners), and InMobi CMP.</li>
-        <li><strong>Platform and SDK providers:</strong> Google Play (app distribution, billing, optional Play Games leaderboards, Android Auto Backup, and Android Vitals) and Unity Technologies (Unity In-App Purchasing and Unity Gaming Services Core).</li>
+        <li><strong>Platform and SDK providers:</strong> Google Play (app distribution, billing, optional Play Games leaderboards, Android Auto Backup, and Android Vitals) and Unity Technologies (Unity In-App Purchasing, Unity Analytics, Unity Diagnostics, and Unity Gaming Services Core).</li>
         <li><strong>Hosting and communications providers:</strong> GitHub (hosting this website) and our email provider for support correspondence.</li>
         <li><strong>Legal and regulatory recipients:</strong> Professional advisers, courts, or authorities where required by law or to protect legal rights.</li>
       </ul>
@@ -331,7 +342,7 @@
       <p>
         <strong>Young players and parents:</strong> The App is available to teenagers as well as adults, subject to app store
         ratings and device controls. We do not offer player accounts or ask for personal contact details inside the App, though
-        integrated advertising, leaderboard, and store services may collect device and usage data as described above. Parents or guardians who
+        integrated advertising, analytics, diagnostics, leaderboard, and store services may collect device and usage data as described above. Parents or guardians who
         have questions or wish to request deletion of personal data held by us or processed on our behalf can contact
         <a href="mailto:support@famebillie.com">support@famebillie.com</a>.
       </p>
