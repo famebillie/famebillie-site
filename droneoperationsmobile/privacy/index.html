@@ -114,7 +114,7 @@
       <p class="meta">
         <strong>Developer:</strong> BILLIE GAMES LTD (FameBillie) &nbsp;|&nbsp;
         <strong>Package ID:</strong> <code>com.famebillie.droneoperations</code> &nbsp;|&nbsp;
-        <strong>Last updated:</strong> 22 December 2026
+        <strong>Last updated:</strong> 26 December 2026
       </p>
 
       <p>
@@ -156,9 +156,10 @@
           is controlled by your Google Play Games profile settings.
         </li>
         <li>
-          <strong>Advertising and consent SDKs:</strong> The App integrates <strong>Unity LevelPlay (ironSource)</strong> mediation,
-          <strong>Unity Ads</strong> and <strong>Google AdMob</strong> to show interstitial and rewarded video ads, along with
-          <strong>Google User Messaging Platform</strong> to manage regional advertising privacy and consent choices. When these
+          <strong>Advertising and consent SDKs:</strong> The App integrates <strong>Unity LevelPlay (ironSource)</strong> mediation
+          and <strong>Unity Ads</strong> to show interstitial and rewarded video ads, along with
+          <strong>InMobi CMP</strong> to determine applicable regional privacy rules (using approximate IP-based location) and
+          manage your advertising privacy and consent choices. When these
           services are used, ad partners may automatically
           collect and share device, advertising and user identifiers (such as your Android Advertising ID and App Set ID), approximate
           location inferred from your IP address (never precise GPS), technical device details (model, OS version, language,
@@ -209,7 +210,7 @@
           fix crashes using aggregated Android Vitals reports, and handle privacy enquiries or legal claims.
         </li>
         <li>
-          <strong>Legal obligations:</strong> Keeping required accounting, tax, or statutory data protection and complaint records.
+          <strong>Legal obligations:</strong> Managing required regional privacy choices and keeping required accounting, tax, or statutory data protection and complaint records.
         </li>
       </ul>
       <p>
@@ -223,11 +224,12 @@
 
       <h2>4. Advertising and privacy choices</h2>
       <p>
-        Where required by law (including in the UK, EEA, and Switzerland), the App asks for your consent using
-        <strong>Google User Messaging Platform</strong> before loading advertisements or using advertising-related device storage and
-        access technologies. You can refuse or withdraw consent at any time without affecting prior lawful processing. In regions
+        Where required by law (including in the UK, EEA, and Switzerland), the App uses
+        <strong>InMobi CMP</strong> to request your consent before loading personalised advertisements or using consent-dependent
+        advertising storage and access technologies, and requests only restricted ads if consent is refused or the consent service
+        cannot be reached. You can refuse or withdraw consent at any time without affecting prior lawful processing. In regions
         where privacy options are required, you can review or update your advertising choices inside the App via
-        <em>Settings &rarr; Info &amp; Legal &rarr; Privacy Options</em>, which also clears previously loaded ads.
+        <em>Settings &rarr; Info &amp; Legal &rarr; Privacy Options</em>, which clears previously loaded ads when your choices change.
       </p>
       <p>
         Refusing personalised ads does not necessarily stop all ads from appearing, and any remaining non-personalised or
@@ -252,7 +254,7 @@
         with or processed by:
       </p>
       <ul>
-        <li><strong>Advertising and consent partners:</strong> Unity LevelPlay (ironSource), Unity Ads, Google AdMob, their associated advertising demand partners, and Google User Messaging Platform.</li>
+        <li><strong>Advertising and consent partners:</strong> Unity LevelPlay (ironSource), Unity Ads (and associated advertising demand partners), and InMobi CMP.</li>
         <li><strong>Platform and SDK providers:</strong> Google Play (app distribution, billing, optional Play Games leaderboards, Android Auto Backup, and Android Vitals) and Unity Technologies (Unity In-App Purchasing and Unity Gaming Services Core).</li>
         <li><strong>Hosting and communications providers:</strong> GitHub (hosting this website) and our email provider for support correspondence.</li>
         <li><strong>Legal and regulatory recipients:</strong> Professional advisers, courts, or authorities where required by law or to protect legal rights.</li>
@@ -265,7 +267,8 @@
       <ul>
         <li>Unity Technologies: <a href="https://unity.com/legal/game-player-and-app-user-privacy-policy" target="_blank" rel="noopener noreferrer">https://unity.com/legal/game-player-and-app-user-privacy-policy</a></li>
         <li>ironSource / Unity LevelPlay: <a href="https://www.is.com/privacy-policy/" target="_blank" rel="noopener noreferrer">https://www.is.com/privacy-policy/</a></li>
-        <li>Google: <a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">https://policies.google.com/privacy</a> (and how Google uses data from partner apps: <a href="https://policies.google.com/technologies/partner-sites" target="_blank" rel="noopener noreferrer">https://policies.google.com/technologies/partner-sites</a>)</li>
+        <li>InMobi (InMobi CMP): <a href="https://www.inmobi.com/privacy-policy" target="_blank" rel="noopener noreferrer">https://www.inmobi.com/privacy-policy</a></li>
+        <li>Google: <a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">https://policies.google.com/privacy</a></li>
         <li>GitHub: <a href="https://docs.github.com/en/site-policy/privacy-policies/github-privacy-statement" target="_blank" rel="noopener noreferrer">https://docs.github.com/en/site-policy/privacy-policies/github-privacy-statement</a></li>
       </ul>
       <p>
@@ -283,7 +286,7 @@
         and Google backup settings. Support and privacy emails are kept only as long as reasonably needed to resolve your
         enquiry, keep required statutory rights or complaint records, and handle potential legal claims, after which they are
         deleted or anonymised. Any accounting, tax, or corporate records we hold are retained for the period required by UK law.
-        Data held by Unity, ironSource, and Google is retained under their own policies.
+        Data held by Unity, ironSource, InMobi, and Google is retained under their own policies.
       </p>
       <p>
         <strong>Security:</strong> According to our providers' documentation, network traffic used by integrated SDKs, Google Play
@@ -302,7 +305,7 @@
         settings. You can remove backed-up data in your Android or Google Drive settings.
         To request deletion of personal data held by us or processed on our behalf, email
         <a href="mailto:support@famebillie.com">support@famebillie.com</a>. For data controlled independently by Unity,
-        ironSource, or Google, you can also use the privacy portals in their policies above.
+        ironSource, InMobi, or Google, you can also use the privacy portals in their policies above.
       </p>
 
       <h2>7. Your privacy rights and complaints</h2>
@@ -317,7 +320,7 @@
         You can exercise these rights for personal data we hold or that service providers process on our behalf by emailing
         <a href="mailto:support@famebillie.com">support@famebillie.com</a>. Because we do not operate player accounts, we may
         ask for reasonable details to locate relevant records or verify your request. For data controlled independently by
-        Google, Unity, or ironSource, you may also exercise your rights directly with them.
+        Google, Unity, ironSource, or InMobi, you may also exercise your rights directly with them.
       </p>
       <p>
         <strong>US state privacy rights:</strong> Depending on your US state of residence, you may have rights to access or
